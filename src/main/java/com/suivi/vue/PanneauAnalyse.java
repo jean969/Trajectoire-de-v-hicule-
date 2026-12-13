@@ -224,6 +224,12 @@ public class PanneauAnalyse extends VBox {
         rmsAng.setText(String.format("%.2f", Math.sqrt(sommeAng2 / n)));
     }
 
+    /** Force un rafraîchissement immédiat (pause, capture, export). */
+    public void forcerMaj(ResultatSimulation resultat) {
+        dernierRafraichissement = 0;
+        maj(resultat);
+    }
+
     private void reinitialiserAccumulateurs() {
         traites = 0;
         dernierCompte = -1;
