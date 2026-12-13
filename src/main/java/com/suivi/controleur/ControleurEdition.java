@@ -4,8 +4,8 @@ import com.suivi.trajectoire.GestionnaireTrajectoires;
 import com.suivi.trajectoire.TrajectoireComposee;
 
 /**
- * Contr?leur d?di? ? l'?dition/gestion des trajectoires (s?lection, renommage, liste).
- * L'?dition de base (ajout/suppression de morceaux) est g?r?e par ControleurSimulation
+ * Contrôleur dédié à l'édition/gestion des trajectoires (sélection, renommage, liste).
+ * L'édition de base (ajout/suppression de morceaux) est gérée par ControleurSimulation
  * pour garder la synchronisation simulation <-> affichage simple.
  */
 public class ControleurEdition {
