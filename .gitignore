@@ -1,0 +1,25 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+release.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Exports / fichiers générés par l'application
+*.traj
+*.csv
+*.png
+!docs/**/*.png
