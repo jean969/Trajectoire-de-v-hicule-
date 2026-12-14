@@ -4,16 +4,6 @@ import com.suivi.commande.Commande;
 import com.suivi.vehicule.EtatVehicule;
 import com.suivi.vehicule.ParametresVehicule;
 
-/**
- * Modèle cinématique bicyclette appliqué au point P (milieu essieu arrière).
- *
- * x'     = vP * cos(theta)
- * y'     = vP * sin(theta)
- * theta' = vP * tan(delta) / L  = vP * kappa
- *
- * La commande fournit delta et la vitesse du centre d'inertie vG. Pour intégrer la
- * pose de P on utilise la vitesse de P : vP = vG / hypot(1, d*kappa_cmd) où kappa_cmd = tan(delta)/L.
- */
 public final class ModeleCinematique {
     private ModeleCinematique() {}
 
@@ -32,3 +22,4 @@ public final class ModeleCinematique {
 
     public record Derivee(double dx, double dy, double dtheta, double vP) {}
 }
+
